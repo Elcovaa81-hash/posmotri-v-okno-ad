@@ -122,7 +122,6 @@ ol {
   cursor: pointer;
 }
 
-.search-form__label:has(.search-form__checkbox:hover),
 .search-form__label:hover .search-form__label-text {
   text-decoration: underline;
 }
@@ -220,7 +219,6 @@ ol {
 }
 
 .title {
-  color: #fff;
   font-family: Oswald, sans-serif;
   font-size: 75px;
   font-weight: 700;
@@ -312,7 +310,6 @@ ol {
 .content__video-card-thumbnail {
   flex-shrink: 0;
   width: 194px;
-  min-width: 194px;
   height: 103px;
   object-fit: cover;
   object-position: center;
