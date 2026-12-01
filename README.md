@@ -1,5 +1,7 @@
 # Посмотри в окно
 
+Репозиторий проекта: [https://github.com/Elcovaa81-hash/posmotri-v-okno-ad](https://github.com/Elcovaa81-hash/posmotri-v-okno-ad)
+
 Учебный проект Яндекс Практикума: вёрстка (CSS) для готового приложения «Посмотри в окно». Приложение загружает видео из внешнего источника, показывает список карточек и позволяет искать ролики по городу и времени суток.
 
 ## Что сделано
@@ -22,6 +24,11 @@ fonts/              шрифты и fonts.css
 ```
 
 ## Запуск
+
+```bash
+git clone https://github.com/Elcovaa81-hash/posmotri-v-okno-ad.git
+cd posmotri-v-okno-ad
+```
 
 Откройте `index.html` в браузере (Chrome, Firefox или Яндекс Браузер). Нужен доступ в интернет — видео подгружаются с внешнего сервера.
 
